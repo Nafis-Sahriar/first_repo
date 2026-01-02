@@ -1,7 +1,7 @@
 #one time , once in a project, initialize
 
 git init
-git add .
+git add .  <-- Everytime I need it. 
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/Nafis-Sahriar/first_repo.git
